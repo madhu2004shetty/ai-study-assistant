@@ -1,0 +1,13 @@
+User
+ ↓
+Angular Frontend
+ ↓
+Spring Boot Backend
+ ↓
+FastAPI AI Service
+ ↓
+RAG Pipeline
+ ↓
+Chroma Vector DB
+ ↓
+Ollama + Llama3
