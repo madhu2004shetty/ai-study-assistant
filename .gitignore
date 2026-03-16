@@ -1,0 +1,21 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Vector database
+chroma_db/
+
+# Uploaded files
+uploads/
+
+# Node modules
+node_modules/
+
+# Angular build
+dist/
+
+# Environment
+.env
+
+# VSCode
+.vscode/
